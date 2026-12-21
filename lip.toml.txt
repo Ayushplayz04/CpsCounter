@@ -1,0 +1,17 @@
+format = 4
+id = "github.com/Ayushplayz04/CpsCounter"
+version = "1.3.0"
+
+[info]
+name = "CpsCounter"
+description = "CPS counter and CPS limiter for LeviLauncher. Works with touch and mouse."
+tags = ["utility", "hud"]
+logo = "https://raw.githubusercontent.com/Ayushplayz04/CpsCounter/refs/heads/main/icon.png"
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/CpsCounter.mcmod"]
